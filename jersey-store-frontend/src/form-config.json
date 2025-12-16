@@ -1,0 +1,48 @@
+{
+  "login": [
+    {
+      "id": "username",
+      "label": "Username",
+      "type": "text",
+      "placeholder": "Neymar Junior",
+      "icon": "user"
+    },
+    {
+      "id": "password",
+      "label": "Password",
+      "type": "password",
+      "placeholder": "••••••••",
+      "icon": "lock"
+    }
+  ],
+  "signup": [
+    {
+      "id": "username",
+      "label": "Username",
+      "type": "text",
+      "placeholder": "Neymar Junior",
+      "icon": "user"
+    },
+    {
+      "id": "email",
+      "label": "Email Address",
+      "type": "email",
+      "placeholder": "neymarjr@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "id": "password",
+      "label": "Password",
+      "type": "password",
+      "placeholder": "••••••••",
+      "icon": "lock"
+    },
+    {
+      "id": "confirmPassword",
+      "label": "Confirm Password",
+      "type": "password",
+      "placeholder": "••••••••",
+      "icon": "refresh"
+    }
+  ]
+}
